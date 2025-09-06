@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Outfit';
+}
+body{
+    background: #fff;
+   text-align: center;
+   font-family: 'Outfit';
+   min-height: 120vh;
+}
+.logo{
+    margin-bottom: 10px;
+} 
+.signin-contaner{
+    max-width: 350px;
+
+    margin: auto;
+    border: 1px solid #d2d2d2;
+    margin-top: 20px;
+    padding: 20px 26px;
+    border-radius: 8px;
+    text-align: left;
+
+}  
+.signin-title{
+    font-size: 28px;
+    font-weight: 400;
+    
+}
+.input-label{
+    margin-top: 20px;
+   
+}
+.signin-contaner input{
+    width: 100%;
+    height: 32px;
+    margin-top: 5px;
+    padding:3px 8px;
+    border-radius: 3px;
+    border: 1px solid #a0a0a0;
+    font-size: 12px;
+
+}
+.signin-contaner input:focus{
+    outline: none;
+    border: 1px solid #f90;
+}
+.signin-contaner button{
+    width: 100%;
+    height: 32px;
+    margin: 15px 0;
+    background: #ffd814;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+.signin-contaner button:hover{
+    background: #f90;
+}
+.signin_condition{
+    font-size: 12px;
+    margin-top: 10px;
+    color: #666;
+}
+.signin_condition span{
+    color: #0066c0;
+    
+}
+.signin-help{
+    font-size: 13px;
+    margin: 20px 0;
+    color: #666;
+}
+.signin-help span{
+    color: #0066c0;
+}
+.signin-contaner hr{
+    border: none;
+    height: 1px;
+    background: #d4d4d4;
+}
+.signin-contaner h4{
+    font-size: 14px;
+    margin: 15px 0;
+}
+.signin-business{
+    font-size: 13px;
+  
+}
+.signin-bottom{
+    max-width: 350px;
+    font-size: 13px;
+    margin: auto;
+    padding: 20px 26px;
+    text-align: center;
+    color: #737373;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+.signin-bottom hr{
+    border: 1px solid #c3c3c3;
+    height: 1px;
+    background: #fff;
+    width: 110px;
+}
+.signin-signup-btn{
+    background: #fff;
+    border: 1px solid #c3c3c3;
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+.signin-signup-btn:hover{
+    background: #f90;
+}
+footer{
+    width: 100%;
+    height: auto;
+    max-height: 200px  ;
+    margin-top: 40px;
+    padding: 20px 0;
+    position: fixed;
+    border: 2px solid #ededed;
+    font-size: 12px;
+    bottom: 0;
+    background: linear-gradient(to bottom, #f4f4f4,#fff);
+}
+footer.footer-links{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+footer .footer-link a{
+    text-decoration: none;
+    color: #0066c0;
+}
